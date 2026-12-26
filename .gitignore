@@ -1,0 +1,25 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies (none required by default)
+/vendor/
+/node_modules/
+
+# Local database and runtime files
+/storage/*
+!/storage/.gitkeep
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Logs, caches and editor files
+*.log
+.phpunit.result.cache
+cookies.txt
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
